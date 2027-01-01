@@ -1,7 +1,7 @@
 # 小木屋・螺旋基樁・LGS
 
 - 正式網址：https://cabin-screw-pile.pages.dev
-- 檔案：dist/index.html、dist/manifest.json、dist/assets/（五幕分鏡圖、cabin.mp4 照片換幕影片、poster）
+- 檔案：dist/index.html、dist/manifest.json、dist/assets/（十三幕分鏡圖、cabin.mp4 照片換幕影片、poster）
 - 內容：池邊 A 字斜屋頂小木屋（D 生態教育屋形狀位置）；玄關太陽能供電、熱水器、儲藏室、入口右側隱蔽、屋頂太陽能板、二樓小平台曬衣、花玻璃欄杆隱私；螺旋基樁架高防潮、底板直接安裝、LGS 耐震防潮。真實案例超連結可點擊。
 - 規格照原文，待確認分開標示，不編造。文字精簡，分享標題只留主題。
 - 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name cabin-screw-pile 更新同一網址；同步 kunhai-meeting-2027/cabin/（影片與圖片二進位未進 GitHub，README 有網站連結）。
@@ -13,3 +13,4 @@
 - 2027-01-01 V5：二樓陽台曬衣隱私解法（花玻璃/格柵遮蔽、內縮曬衣區、上下通風），分鏡十一幕。
 - 2027-01-01 V6：一二樓內部格局照片與平面示意，分鏡十三幕。
 - 2027-01-01 V7：錯誤圖全換。以滿意基準圖（池邊一排 A 字深色斜屋頂太陽能板、菱格玻璃、二樓花玻璃平台、玻璃罐燈）為基礎重生平台／曬衣隱私內／二樓三幕，曬衣藏花玻璃＋木格柵後、看不到衣服；影片照 1–13 幕序重剪 78 秒。
+- 2027-01-01 V8：重新部署十三幕版至正式網址，線上回讀十三幕／看不到衣服，影片文字同步十三幕。
