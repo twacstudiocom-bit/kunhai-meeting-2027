@@ -7,3 +7,4 @@
 - 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name cabin-screw-pile 更新同一網址；同步 kunhai-meeting-2027/cabin/（影片與圖片二進位未進 GitHub，README 有網站連結）。
 
 - 2027-01-01 V1：五幕分鏡（正面／玄關／平台／螺旋基樁／池邊黃昏）照片換幕影片，部署 cabin-screw-pile，存入 kunhai-meeting-2027/cabin/
+- 2027-01-01 V2：外型以使用者圖為基準重生分鏡（A字深色斜屋頂太陽能板、菱格玻璃、二樓花玻璃平台、池邊玻璃罐燈），第五幕用基準圖；影片照片換幕重剪。
