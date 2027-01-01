@@ -20,65 +20,96 @@
 <meta name="theme-color" content="#23401c">
 <meta name="apple-mobile-web-app-title" content="AI 智慧滴灌山葵光電溫室">
 <style>
-:root{--ink:#101613;--paper:#f4f6f1;--wasabi:#5d8a3c;--deep:#23401c;--mist:#dfe9d8;--red:#d43a2a;--gold:#c9a24b;--line:#c8d2c0}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+:root{--ink:#101613;--paper:#f4f6f1;--wasabi:#466e2f;--deep:#23401c;--mist:#dfe9d8;--red:#b02a1e;--line:#b9c7ac;--muted:#4d5c48}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+body{font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:16px}
+img,video,iframe{max-width:100%}
+a,button{-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1080px;margin:auto;padding:0 20px}
-header{background:var(--deep);color:#fff;padding:56px 0 44px;position:relative;overflow:hidden}
-header:before{content:"";position:absolute;inset:auto -10% -55% auto;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#7fb35a55,transparent 65%)}
-.kicker{letter-spacing:.35em;font-size:12px;color:#bcd6a8}
-h1{font-size:clamp(32px,6vw,58px);line-height:1.15;margin:14px 0}
-h1 em{font-style:normal;color:#a8d47e}
-.sub{max-width:640px;color:#e2ecda}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.chip{border:1px solid #ffffff55;border-radius:999px;padding:7px 16px;font-size:14px;background:#ffffff14}
-.chip b{color:#cde8b2}
-nav{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
-nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
-nav a{color:var(--deep);text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+header{background:var(--deep);color:#fff;padding:60px 0 48px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;inset:auto -10% -55% auto;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,#7fb35a55,transparent 65%);pointer-events:none}
+header .wrap{position:relative}
+.kicker{letter-spacing:.35em;font-size:12.5px;font-weight:700;color:#cde8b2}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.18;letter-spacing:.01em;margin:16px 0}
+h1 em{font-style:normal;color:#b7e08c}
+.sub{max-width:660px;color:#e8f2de;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{border:1px solid #ffffff66;border-radius:999px;padding:8px 16px;font-size:14.5px;background:#ffffff14;line-height:1.5}
+.chip b{color:#d6f0ba}
+nav{position:sticky;top:0;background:#fffffff5;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{color:var(--deep);text-decoration:none;font-weight:700;font-size:15px;padding:10px 16px;border-radius:999px;white-space:nowrap;min-height:48px;display:inline-flex;align-items:center}
 nav a:hover{background:var(--mist)}
-section{padding:52px 0 8px}
-h2{font-size:clamp(24px,4vw,34px);margin-bottom:6px}
-h2 span{color:var(--wasabi);font-size:.55em;letter-spacing:.25em;display:block}
-.lead{color:#43503e;max-width:760px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{color:var(--deep);margin-bottom:8px;font-size:17px}
-.card p{font-size:15px;color:#3c4738}
-.num{font-size:34px;font-weight:800;color:var(--wasabi);line-height:1.1}
-.fig{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;overflow-x:auto}
+section{padding:56px 0 12px;scroll-margin-top:68px}
+h2{font-size:clamp(25px,4vw,34px);line-height:1.3;margin-bottom:8px}
+h2 span{color:var(--wasabi);font-size:14px;letter-spacing:.25em;display:block;margin-bottom:6px}
+.stage h2 span{color:#a8d47e}
+.lead{color:#3d4c38;max-width:780px;margin-bottom:24px;font-size:16.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.mt{margin-top:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{color:var(--deep);margin-bottom:8px;font-size:17.5px;line-height:1.45}
+.card p{font-size:15.5px;color:#36422f}
+.num{font-size:34px;font-weight:800;color:var(--wasabi);line-height:1.15;margin-bottom:6px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .fig svg{min-width:640px;width:100%;height:auto;display:block}
-.figcap{font-size:13px;color:#5a6854;margin-top:10px}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.step{background:var(--deep);color:#fff;border-radius:16px;padding:18px;position:relative}
-.step i{font-style:normal;font-size:12px;letter-spacing:.2em;color:#a8d47e}
-.step h3{font-size:16px;margin:6px 0}.step p{font-size:13.5px;color:#dce9d2}
-.step:not(:last-child):after{content:"›";position:absolute;right:-13px;top:42%;font-size:26px;color:var(--wasabi);z-index:2;font-weight:800}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;font-size:15px}
-th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:var(--mist);color:var(--deep);width:34%}
-.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
-.given{background:#e3efd6;color:var(--deep)}.calc{background:#f3e8cd;color:#7a5c14}.todo{background:#f8ddd8;color:#8c2417}
-.warn{border-left:5px solid var(--red);background:#fff;padding:18px 20px;border-radius:0 16px 16px 0}
-.warn h3{color:var(--red);margin-bottom:6px}
-ul{padding-left:22px}li{margin:6px 0}
-.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-button{font:inherit;font-weight:700;border:1.5px solid var(--wasabi);background:#fff;color:var(--deep);border-radius:999px;padding:9px 20px;cursor:pointer;min-height:44px}
+.figcap{font-size:14px;color:var(--muted);margin-top:12px;line-height:1.65}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.step{background:var(--deep);color:#fff;border-radius:16px;padding:20px;position:relative}
+.step i{font-style:normal;font-size:12.5px;font-weight:700;letter-spacing:.2em;color:#b7e08c}
+.step h3{font-size:16.5px;margin:8px 0 6px;line-height:1.45}.step p{font-size:14.5px;color:#e2efdb;line-height:1.65}
+.step:not(:last-child):after{content:"›";position:absolute;right:-14px;top:40%;font-size:26px;color:var(--wasabi);z-index:2;font-weight:800;line-height:1}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:16px;background:#fff}
+table{width:100%;min-width:600px;border-collapse:collapse;background:#fff;font-size:15.5px;line-height:1.65}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--mist);color:var(--deep);width:32%}
+thead th{background:var(--deep);color:#fff}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;border-radius:6px;padding:2px 9px;margin-left:8px;vertical-align:1px;white-space:nowrap;line-height:1.5}
+.given{background:#e3efd6;color:var(--deep)}.calc{background:#f3e8cd;color:#6e520f}.todo{background:#f8ddd8;color:#7d1f13}
+.warn{border-left:5px solid var(--red);background:#fff;padding:20px 22px;border-radius:0 16px 16px 0}
+.warn h3{color:var(--red);margin-bottom:6px;font-size:17.5px}
+ul{padding-left:22px}li{margin:8px 0;line-height:1.7}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+button{font:inherit;font-weight:700;border:1.5px solid var(--wasabi);background:#fff;color:var(--deep);border-radius:999px;padding:12px 22px;cursor:pointer;min-height:48px;min-width:48px}
+button:hover{background:var(--mist)}
 button.on{background:var(--wasabi);color:#fff}
-footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-size:14px}
-@media(max-width:640px){.step:not(:last-child):after{display:none}th{width:40%}th,td{padding:10px 12px}}
-
-.stage{background:#07110d;color:#dff3e4;padding:44px 0}
-.stage h2{color:#fff}.stage .lead{color:#a9c8ae}
-.panel{background:#0b1c13;border:1px solid #1e4630;border-radius:18px;overflow:hidden}
-#cv{width:100%;height:440px;display:block;touch-action:none;cursor:grab}
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:#1e4630}
-.metric{background:#0a1810;padding:14px}.metric small{color:#7fd6a4;letter-spacing:.12em}.metric b{display:block;font-size:22px;color:#fff}
-.stagebtns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.stagebtns button{background:transparent;color:#dff3e4;border-color:#2c6b45}
-.stagebtns button.on{background:#f2b33d;color:#201503;border-color:#f2b33d}
-#stageDesc{color:#cfe8d4;min-height:52px}
-@media(max-width:640px){#cv{height:340px}}
+footer{margin-top:64px;background:var(--ink);color:#d9e9cc;padding:38px 0;font-size:14.5px;line-height:1.7}
+.stage{background:#07110d;color:#dff3e4;padding:52px 0 40px}
+.stage h2{color:#fff}.stage .lead{color:#bcd8c0}
+.panel{background:#0b1c13;border:1px solid #2c6b45;border-radius:18px;overflow:hidden}
+.panel iframe{width:100%;height:clamp(440px,78vh,760px);border:0;display:block;background:#07110d}
+.panel video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#000}
+.cta{margin-top:16px}
+.cta a{display:inline-flex;align-items:center;min-height:52px;background:#f2b33d;color:#201503;font-weight:800;text-decoration:none;border-radius:999px;padding:13px 26px;font-size:16px}
+#stageDesc{color:#dff0d6;margin-top:16px;font-size:15.5px}
+@media(max-width:900px){.step:not(:last-child):after{display:none}}
+@media(max-width:640px){
+ .wrap{padding:0 16px}
+ header{padding:44px 0 36px}
+ section{padding:44px 0 8px;scroll-margin-top:68px}
+ .stage{padding:40px 0 32px}
+ .panel iframe{height:clamp(400px,68vh,560px)}
+ .grid{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr 1fr}
+ .fig{padding:14px}
+ th{width:36%}th,td{padding:11px 13px}
+ table{min-width:0}thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ tbody tr{padding:12px 16px;border-bottom:1px solid var(--line)}
+ tbody tr:last-child{border-bottom:0}
+ tbody td{padding:2px 0;border-bottom:0}
+ tbody td:first-child{font-weight:800;color:var(--deep);font-size:16px}
+ .card{padding:20px}
+ .sub{font-size:16px}
+ .cta a{width:100%;justify-content:center}
+}
+@media(max-width:340px){.flow{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="wrap">
 <div class="kicker">KUNHAI</div>
@@ -92,22 +123,22 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <section class="stage" id="refanim"><div class="wrap">
 <h2><span>REFERENCE</span>昭志動畫網站</h2>
 <p class="lead">昭志溫室動畫站：3D 階段切換與監控面板在下方直接操作；山葵規格解說在本站後段。</p>
-<div class="panel"><iframe src="https://tainan-greenhouse-closed.pages.dev/project/" title="昭志工業示範專案動畫網站" loading="lazy" style="width:100%;height:78vh;min-height:520px;border:0;display:block;background:#07110d"></iframe></div>
-<p style="margin-top:14px"><a href="https://tainan-greenhouse-closed.pages.dev/project/" target="_blank" rel="noopener" style="display:inline-block;background:#f2b33d;color:#201503;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 24px">全螢幕開啟昭志動畫網站 ↗</a></p>
+<div class="panel"><iframe src="https://tainan-greenhouse-closed.pages.dev/project/" title="昭志工業示範專案動畫網站" loading="lazy" width="1280" height="760" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="cta"><a href="https://tainan-greenhouse-closed.pages.dev/project/" target="_blank" rel="noopener">全螢幕開啟昭志動畫網站 ↗</a></p>
 </div></section>
 <section class="stage" id="stage3d"><div class="wrap">
 <h2><span>00 FILM</span>山葵溫室解說影片</h2>
 <p class="lead">寫實運鏡依序呈現：山葵滴灌水線路、150–170 cm 山形鋁塑板與植栽、AI 電控室與機房、準備室、走道。點播放即可觀看，可全螢幕。</p>
-<div class="panel"><video controls playsinline preload="metadata" poster="assets/wasabi-poster.jpg" style="width:100%;aspect-ratio:16/9;display:block;background:#000" aria-label="山葵光電溫室解說影片">
+<div class="panel"><video controls playsinline preload="none" poster="assets/wasabi-poster.jpg" width="1280" height="720" aria-label="山葵光電溫室解說影片">
 <source src="assets/wasabi-greenhouse.mp4" type="video/mp4">
 您的瀏覽器不支援影片播放，請<a href="assets/wasabi-greenhouse.mp4">下載影片</a>觀看。
 </video></div>
-<p id="stageDesc" style="margin-top:14px">準備室在前端、機房電控室在另一端、山形高 150–170 cm、頂部滴灌。</p>
+<p id="stageDesc">準備室在前端、機房電控室在另一端、山形高 150–170 cm、頂部滴灌。</p>
 </div></section>
 <section id="plan"><div class="wrap">
 <h2><span>01 PLAN</span>平面配置：5 × 30 米</h2>
 <p class="lead">前端 5 米為準備室，中段為種植段，機房電控室在另一端。橫向 1 米走道、1 米種植帶交錯，兩側與中央都能走到每一株——採收、巡檢不用跨越種植區。</p>
-<div class="ctl"><button class="on" onclick="mode(this,'all')">全圖</button><button onclick="mode(this,'water')">只看水路</button><button onclick="mode(this,'people')">只看動線</button></div>
+<div class="ctl" role="group" aria-label="平面圖顯示模式"><button type="button" class="on" aria-pressed="true" onclick="mode(this,'all')">全圖</button><button type="button" aria-pressed="false" onclick="mode(this,'water')">只看水路</button><button type="button" aria-pressed="false" onclick="mode(this,'people')">只看動線</button></div>
 <div class="fig"><svg viewBox="0 0 980 300" role="img" aria-label="溫室平面圖">
 <rect x="70" y="40" width="840" height="200" fill="#fbfdf8" stroke="#23401c" stroke-width="2.5"/>
 <g id="zones">
@@ -129,16 +160,16 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 </g>
 <g id="water" stroke="#2f7fb8" stroke-width="3" fill="none">
 <path d="M840 215 H760 V100 H230"/><path d="M760 140 V180 H230"/>
-<circle cx="840" cy="215" r="7" fill="#2f7fb8"/><text x="840" y="262" text-anchor="middle" font-size="13" fill="#2f7fb8" stroke="none" font-weight="700">營養液儲存／調配</text>
+<circle cx="840" cy="215" r="7" fill="#1f6395"/><text x="840" y="262" text-anchor="middle" font-size="13" fill="#1f6395" stroke="none" font-weight="700">營養液儲存／調配</text>
 </g>
 <g id="people" stroke="#d43a2a" stroke-width="3" fill="none" stroke-dasharray="8 6">
 <path d="M85 140 H230 V60 H760"/><path d="M230 140 H760"/><path d="M230 220 H760"/>
-<text x="560" y="262" text-anchor="middle" font-size="13" fill="#d43a2a" stroke="none" font-weight="700">人員動線：三走道直達全區</text>
+<text x="560" y="262" text-anchor="middle" font-size="13" fill="#b02a1e" stroke="none" font-weight="700">人員動線：三走道直達全區</text>
 </g>
-<g font-size="13" fill="#5a6854"><text x="490" y="28" text-anchor="middle">全長 30 m（前端準備室 5 m ＋ 種植段 ＋ 另一端機房電控室）</text>
+<g font-size="13" fill="#4d5c48"><text x="490" y="28" text-anchor="middle">全長 30 m（前端準備室 5 m ＋ 種植段 ＋ 另一端機房電控室）</text>
 <text x="30" y="145" transform="rotate(-90 30 145)" text-anchor="middle">寬 5 m</text></g>
 </svg><p class="figcap">示意圖，非施工圖，手機可左右滑動看全圖。2027-01-01 使用者修正：原呈現位置為準備室，機房電控室在另一端；機房長度與種植段長度待圖面確認。山形鋁塑板高 150–170 cm。</p></div>
-<div class="grid" style="margin-top:16px">
+<div class="grid mt">
 <div class="card"><div class="num">150 m²</div><h3>總面積（推算）</h3><p>5 × 30 m。準備室與機房分居兩端，種植段長度待機房尺寸確認後重算。</p></div>
 <div class="card"><div class="num">1 : 1.5</div><h3>種植：走道比</h3><p>走道佔比高，換來的是全區可達、低踩踏、好消毒——山葵怕病害，這個取捨合理。</p></div>
 <div class="card"><div class="num">碎石</div><h3>地板</h3><p>排水快、不積水、抑制雜草與病原；但推車與搬運較吃力，走道可考慮加鋪踏板。</p></div>
@@ -149,12 +180,12 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <p class="lead">鋁塑板折成高 150–170 cm 的山形覆在種植帶上，兩邊斜面開孔、依口徑分區栽種；營養液與水從頂部滴入植物，葉面不淋濕、株間不飛濺，減少感染傳播。</p>
 <div class="fig"><svg viewBox="0 0 980 380" role="img" aria-label="溫室剖面圖">
 <rect x="60" y="330" width="860" height="16" fill="#b9a888"/>
-<g font-size="12" fill="#5a6854"><text x="490" y="366" text-anchor="middle">碎石地板</text></g>
+<g font-size="12" fill="#4d5c48"><text x="490" y="366" text-anchor="middle">碎石地板</text></g>
 <g fill="rgba(43,74,122,.85)" stroke="#7fb3ff" stroke-width="1.5"><path d="M120 78 L210 48 L300 78 L390 48 L480 78 L570 48 L660 78 L750 48 L840 78 L840 90 L750 60 L660 90 L570 60 L480 90 L390 60 L300 90 L210 60 L120 90 Z"/></g><text x="360" y="36" text-anchor="middle" font-size="14" font-weight="700" fill="#2b4a7a">屋頂光電板</text>
 <!-- drip lines -->
 <g stroke="#2f7fb8" stroke-width="3"><path d="M120 130 H860"/></g>
-<g fill="#2f7fb8" font-size="16"><text x="300" y="160">💧</text><text x="420" y="160">💧</text><text x="620" y="160">💧</text><text x="740" y="160">💧</text></g>
-<text x="490" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#2f7fb8">頂部滴灌管線：滴入植物，減少感染</text>
+<g fill="#1f6395" font-size="16"><text x="300" y="160">💧</text><text x="420" y="160">💧</text><text x="620" y="160">💧</text><text x="740" y="160">💧</text></g>
+<text x="490" y="120" text-anchor="middle" font-size="14" font-weight="700" fill="#1f6395">頂部滴灌管線：滴入植物，減少感染</text>
 <!-- mountain folds -->
 <g fill="#9db98a" stroke="#23401c" stroke-width="2.5">
 <path d="M250 330 L360 190 L470 330 Z"/><path d="M570 330 L680 190 L790 330 Z"/></g>
@@ -166,7 +197,7 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <text x="490" y="205" text-anchor="middle" font-size="13" fill="#43503e">鋁塑板折山形</text>
 <text x="490" y="228" text-anchor="middle" font-size="13" fill="#43503e">兩邊開孔 · 分區不同口徑</text>
 </svg><p class="figcap">剖面示意（手機可左右滑動）：山形高度 150–170 cm（2027-01-01 使用者給定），開孔口徑級距、滴頭間距待定；屋頂光電形式與發電量待確認。</p></div>
-<div class="grid" style="margin-top:16px">
+<div class="grid mt">
 <div class="card"><h3>為什麼折山形</h3><p>斜面讓多餘水往兩側流、不停留在株心；開孔在斜面上，根部通氣、採收時整株可由孔位拔取，分區口徑對應不同生長期。</p></div>
 <div class="card"><h3>為什麼頂部滴入</h3><p>水只到根區，葉面保持乾燥，病原少了飛濺傳播的路徑；用量可逐區計量，AI 依溫度與濕度調整頻率。</p></div>
 <div class="card"><h3>屋頂光電</h3><p>屋頂光電遮陰兼發電，供電控、泵浦與監測；山葵喜陰涼，遮陰與發電同向。</p></div>
@@ -186,8 +217,9 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <section id="spec"><div class="wrap">
 <h2><span>04 SPEC</span>規格表</h2>
 <p class="lead"><span class="tag given">會議給定</span> 為原始資訊；<span class="tag calc">推算</span> 為本頁計算；<span class="tag todo">待確認</span> 不可當施工依據。</p>
-<table>
-<tr><th>項目</th><th>內容</th></tr>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">項目</th><th scope="col">內容</th></tr></thead>
+<tbody>
 <tr><td>溫室尺寸</td><td>寬 5 m、全長 30 m<span class="tag given">會議給定</span>；總面積 150 m²<span class="tag calc">推算</span></td></tr>
 <tr><td>兩端空間</td><td>前端準備室 5 m；機房電控室在另一端，高 2–2.5 m，頂部中空板、上方太陽能，機房長度待確認<span class="tag given">會議給定</span></td></tr>
 <tr><td>橫向配置</td><td>三條走道各 1 m，中間兩條 1 m 種植區<span class="tag given">會議給定</span></td></tr>
@@ -198,7 +230,7 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <tr><td>營養液</td><td>規劃儲存、放出位置及管路配置方向<span class="tag given">會議給定</span>；容量、濃度、回收方式<span class="tag todo">待確認</span></td></tr>
 <tr><td>溫度</td><td>控制 12–15°C<span class="tag given">會議給定</span>；冷源、保溫、濕度目標<span class="tag todo">待確認</span></td></tr>
 <tr><td>種植面積</td><td>待機房長度確認後重算（準備室與機房分居兩端）<span class="tag todo">待確認</span>，株數視口徑與間距<span class="tag todo">待確認</span></td></tr>
-</table></div></section>
+</tbody></table></div></div></section>
 
 <section id="analysis"><div class="wrap">
 <h2><span>05 ANALYSIS</span>分析</h2>
@@ -208,7 +240,7 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 <div class="card"><h3>病害防線已成形</h3><p>頂部滴灌、碎石不積水、走道全可達、準備室做進出緩衝——四道防線都指向同一件事：山葵最怕的爛根與感染，先在設計上擋掉。</p></div>
 <div class="card"><h3>AI 的價值在回授</h3><p>感測溫度、濕度與供液量，自動調整滴灌頻率並告警；沒有回授的「智慧」只是定時器。感測點位與告警規則應先定義。</p></div>
 </div>
-<div class="warn" style="margin-top:16px"><h3>先講清楚的風險</h3>
+<div class="warn mt"><h3>先講清楚的風險</h3>
 <p>12–15°C 在台南是逆氣候種植，冷房電費與設備備援（停電、故障）必須先有答案，否則一次熱浪就可能整批損失。建議先以小區試種驗證溫度維持成本，再放大到全長 30 米。</p></div>
 </div></section>
 
@@ -228,7 +260,7 @@ footer{margin-top:60px;background:var(--ink);color:#cfe0c2;padding:36px 0;font-s
 
 <footer><div class="wrap">依 2027-01-01 資訊製作 · 示意圖非施工圖，待確認項定案後再進圖面與報價。</div></footer>
 <script>
-function mode(btn,m){document.querySelectorAll('.ctl button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');
+function mode(btn,m){document.querySelectorAll('.ctl button').forEach(b=>{b.classList.remove('on');b.setAttribute('aria-pressed','false')});btn.classList.add('on');btn.setAttribute('aria-pressed','true');
 document.getElementById('water').style.opacity=(m=='people')?.12:1;
 document.getElementById('people').style.opacity=(m=='water')?.12:1;}
 
