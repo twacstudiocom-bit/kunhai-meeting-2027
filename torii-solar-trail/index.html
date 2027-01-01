@@ -60,13 +60,13 @@ footer{margin-top:56px;background:var(--deep);color:#cfe0d8;padding:28px 0;font-
 <span class="chip">環島步道寬 <b>1.5 米</b></span>
 </div></div></header>
 <nav><div class="wrap">
-<a href="#concept">構想</a><a href="#lake">環池光電遮蔭</a><a href="#trail">步道鋪設</a><a href="#torii">基樁鳥居</a><a href="#fold">折疊收納</a><a href="#light">玻璃罐燈珠</a><a href="#night">環河亮化</a><a href="#spec">規格</a><a href="#todo">待確認</a>
+<a href="#concept">構想</a><a href="#lake">環池光電遮蔭</a><a href="#trail">步道鋪設</a><a href="#tiles">透光地磚</a><a href="#torii">基樁鳥居</a><a href="#fold">折疊收納</a><a href="#light">玻璃罐燈珠</a><a href="#night">環河亮化</a><a href="#spec">規格</a><a href="#todo">待確認</a>
 </div></nav>
 
 <section id="concept"><div class="wrap">
 <div class="eyebrow">CONCEPT</div><h2>構想</h2>
 <p>環池光電的一環：步道上方以基樁鳥居與鋼索承載可折疊太陽能板，白天發電遮蔭、需要天光或強風時收納；夜間由直接插在步道兩旁土地上的玻璃罐燈珠提供間接照明。</p>
-<figure class="fig"><video controls playsinline preload="metadata" poster="assets/torii-poster.jpg" style="width:100%;border-radius:16px;display:block" src="assets/torii-solar-trail.mp4"></video><figcaption>基樁鳥居對、鋼索拖動太陽能板展開收合、玻璃罐燈珠直接插土亮化、1.5 米環島步道。</figcaption></figure>
+<figure class="fig"><video controls playsinline preload="metadata" poster="assets/torii-poster.jpg" style="width:100%;border-radius:16px;display:block" src="assets/torii-solar-trail.mp4"></video><figcaption>基樁鳥居對、鋼索拖動太陽能板展開收合、玻璃罐燈珠直接插土亮化、1.5 米環島步道、透光地磚 AI 掃描互動。</figcaption></figure>
 </div></section>
 
 <section id="lake"><div class="wrap">
@@ -88,6 +88,22 @@ footer{margin-top:56px;background:var(--deep);color:#cfe0d8;padding:28px 0;font-
 <div class="card"><h3>30×30 透光地磚</h3><p>太陽能透光地磚，RGB ESP32 AI 感測互動發光。</p></div>
 <div class="card"><h3>太陽能遮蔭</h3><p>寬 1 米，架高於步道上方，每塊 500W。</p></div>
 </div></div></section>
+<section id="tiles"><div class="wrap">
+<div class="eyebrow">INTERACTIVE TILES</div><h2>透光地磚・AI 掃描互動</h2>
+<p>攝影機 AI 監控掃描步道，人走過去，地磚跟著腳步亮起；RGB 光效隨位置流動，形成人機互動。</p>
+<div class="grid">
+<figure class="card" style="padding:10px"><img src="assets/tile1.jpg" alt="攝影機掃描步道" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:14px;margin-top:8px"><b>1 攝影機掃描</b>　AI 監控掃描步道範圍。</figcaption></figure>
+<figure class="card" style="padding:10px"><img src="assets/tile2.jpg" alt="腳步觸發地磚亮起" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:14px;margin-top:8px"><b>2 腳步亮起</b>　人走過去，地磚跟著腳步亮。</figcaption></figure>
+<figure class="card" style="padding:10px"><img src="assets/tile3.jpg" alt="RGB光效流動" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:14px;margin-top:8px"><b>3 RGB 流動</b>　光效隨行人位置流動。</figcaption></figure>
+<figure class="card" style="padding:10px"><img src="assets/tile4.jpg" alt="俯視掃描光環" style="width:100%;border-radius:10px;display:block"><figcaption style="font-size:14px;margin-top:8px"><b>4 俯視光環</b>　掃描光環與光跡。</figcaption></figure>
+</div>
+<h3 style="margin:18px 0 10px;color:var(--deep)">真實案例</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://tilde.ini.uzh.ch/~tobi/floor/FloorInteract2003.pdf" target="_blank" rel="noopener">Ada Expo.02 互動地板</a></h3><p>攝影機感測互動地板研究。</p></div>
+<div class="card"><h3><a href="https://yusunsmart.com/certifications/YUSUN-SMART-Radar-Interactive-LED-Floor-Tile-Screen-Technical-Documentation.pdf" target="_blank" rel="noopener">雷達互動地磚</a></h3><p>雷達感測 LED 互動地磚技術文件。</p></div>
+<div class="card"><h3><a href="https://www.lyzerled.com/en/rolling-floor-led.html" target="_blank" rel="noopener">紅外線互動地板</a></h3><p>紅外線感測互動 LED 地板。</p></div>
+</div>
+</div></section>
 <section id="torii"><div class="wrap">
 <div class="eyebrow">TORII</div><h2>基樁鳥居</h2>
 <div class="grid">
@@ -124,6 +140,7 @@ footer{margin-top:56px;background:var(--deep);color:#cfe0d8;padding:28px 0;font-
 <tr><td>環島步道寬度</td><td>1.5 米，基樁與玻璃罐燈珠放兩旁</td><td><span class="tag given">給定</span></td></tr>
 <tr><td>步道鋪設</td><td>廢輪胎＋沙打底，面材架高可活動圓環八向肋，30×30 太陽能透光地磚，RGB ESP32 AI 感測互動發光</td><td><span class="tag given">給定</span></td></tr>
 <tr><td>環池步道</td><td>全長 350.25 米、淨寬 1.80 米，北岸三座可收納光電棚，覆蓋約 27%</td><td><span class="tag given">給定</span></td></tr>
+<tr><td>透光地磚互動</td><td>攝影機 AI 監控掃描，人走過去地磚亮起，RGB 人機互動</td><td><span class="tag given">給定</span></td></tr>
 <tr><td>太陽能遮蔭</td><td>寬 1 米，架高於步道上方，每塊 500W</td><td><span class="tag given">給定</span></td></tr>
 <tr><td>基樁形式補充</td><td>細圓柱 PHC，外徑 300–400mm；鳥居鋼骨用輕鋼</td><td><span class="tag given">給定</span></td></tr>
 <tr><td>基樁間距</td><td>約 1 米</td><td><span class="tag given">給定</span></td></tr>
