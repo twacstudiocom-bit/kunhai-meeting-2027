@@ -4,7 +4,7 @@
 - 檔案：dist/index.html、dist/manifest.json、dist/assets/（十二幕分鏡圖、cabin.mp4 照片換幕影片、poster）
 - 內容：池邊 A 字斜屋頂小木屋（D 生態教育屋形狀位置）；玄關太陽能供電、熱水器、儲藏室、入口右側隱蔽、屋頂太陽能板、二樓小平台曬衣、升高花玻璃隱私；螺旋基樁架高防潮、底板直接安裝、LGS 耐震防潮。真實案例超連結可點擊。
 - 規格照原文，待確認分開標示，不編造。文字精簡，分享標題只留主題。
-- 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name cabin-japanese-lgs 更新同一網址；同步 kunhai-meeting-2027/cabin/（影片與圖片二進位未進 GitHub，README 有網站連結）。
+- 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name cabin-japanese-lgs --branch main --commit-dirty=true（不加 branch 會變 Preview，正式網址不更新） 更新同一網址；同步 kunhai-meeting-2027/cabin/（影片與圖片二進位未進 GitHub，README 有網站連結）。
 
 - 2027-01-01 V1：五幕分鏡（正面／玄關／平台／螺旋基樁／池邊黃昏）照片換幕影片，部署 cabin-japanese-lgs，存入 kunhai-meeting-2027/cabin/
 - 2027-01-01 V2：外型以使用者圖為基準重生分鏡（A字深色斜屋頂太陽能板、菱格玻璃、二樓花玻璃平台、池邊玻璃罐燈），第五幕用基準圖；影片照片換幕重剪。
