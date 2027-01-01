@@ -66,41 +66,34 @@ footer{margin-top:56px;background:var(--deep);color:#cfe0d8;padding:28px 0;font-
 <div class="eyebrow">CONCEPT</div><h2>構想</h2>
 <p>環池光電的一環：步道上方以基樁鳥居與鋼索承載可折疊太陽能板，白天發電遮蔭、需要天光或強風時收納；夜間由步道兩旁玻璃罐燈珠提供間接照明。</p>
 <figure class="fig">
-<svg viewBox="0 0 960 440" role="img" aria-label="四支基樁鳥居與玻璃罐燈珠步道示意">
+<svg viewBox="0 0 960 440" role="img" aria-label="兩對基樁鐵件鳥居與鋼索拖動太陽能板示意">
 <rect width="960" height="440" fill="#0e1a22"/>
-<circle cx="840" cy="62" r="30" fill="#f0c98a"/>
 <path d="M0 345 Q480 315 960 345 L960 440 L0 440Z" fill="#22382e"/>
 <path d="M320 440 L450 345 L510 345 L640 440Z" fill="#4a4238"/>
-<g stroke="#8a7a5c" stroke-width="3"><path d="M375 410 L585 410"/><path d="M400 382 L560 382"/><path d="M425 360 L535 360"/></g>
-<!-- 4 PHC piles -->
+<g fill="#ffdf8a" opacity=".3"><circle cx="277" cy="382" r="32"/><circle cx="681" cy="382" r="32"/></g>
+<ellipse cx="480" cy="398" rx="220" ry="30" fill="#ffdf8a" opacity=".13"/>
+<!-- two pairs PHC piles -->
 <g fill="#b9bcb8" stroke="#7d8280" stroke-width="2">
-<path d="M205 345 L218 130 L238 130 L245 345Z"/><path d="M300 345 L310 118 L330 118 L335 345Z"/>
-<path d="M625 345 L630 118 L650 118 L660 345Z"/><path d="M715 345 L722 130 L742 130 L755 345Z"/></g>
-<g stroke="#8f9491" stroke-width="2"><path d="M212 240 L242 240"/><path d="M306 225 L333 225"/><path d="M628 225 L655 225"/><path d="M719 240 L749 240"/></g>
-<!-- purple iron shrine protrusion -->
-<g fill="none" stroke="#a855f7" stroke-width="10" stroke-linecap="round">
-<path d="M150 165 Q230 120 320 108 Q480 92 640 108 Q730 120 810 82"/>
-<path d="M185 190 Q320 150 480 142 Q640 150 775 165"/></g>
-<!-- red cables -->
-<g stroke="#e23b2e" stroke-width="5" fill="none"><path d="M228 138 L732 138"/><path d="M320 128 L640 128"/></g>
-<!-- blue folding panels zigzag -->
+<path d="M215 345 L226 128 L246 128 L252 345Z"/><path d="M295 345 L303 118 L323 118 L328 345Z"/>
+<path d="M632 345 L637 118 L657 118 L665 345Z"/><path d="M708 345 L714 128 L734 128 L745 345Z"/></g>
+<!-- iron: top protrude + lower connect pair -->
+<g fill="none" stroke="#a855f7" stroke-width="9" stroke-linecap="round">
+<path d="M195 118 Q270 96 350 112"/><path d="M610 112 Q690 96 765 118"/>
+<path d="M228 158 L318 150"/><path d="M642 150 L732 158"/></g>
+<!-- two cables -->
+<g stroke="#e23b2e" stroke-width="5"><path d="M313 132 L647 132"/><path d="M236 142 L724 142"/></g>
+<!-- panels on cables zigzag open/close -->
 <g fill="#2e7fb8" stroke="#9fd4e8" stroke-width="2">
-<path d="M340 140 L395 105 L420 140Z"/><path d="M420 140 L455 105 L490 140Z"/>
-<path d="M490 140 L525 105 L560 140Z"/><path d="M560 140 L595 105 L620 140Z"/></g>
-<!-- night lighting -->
-<g fill="#ffdf8a" opacity=".35"><circle cx="277" cy="382" r="34"/><circle cx="681" cy="382" r="34"/><circle cx="362" cy="359" r="24"/><circle cx="597" cy="359" r="24"/></g>
-<ellipse cx="480" cy="395" rx="230" ry="34" fill="#ffdf8a" opacity=".14"/>
-<!-- bottles tilted in buckets -->
-<g>
-<g><path d="M255 398 L305 398 L298 438 L262 438Z" fill="#c73e2c"/><rect x="268" y="360" width="18" height="44" rx="7" fill="#ffe9a8" transform="rotate(-24 277 382)"/></g>
-<g><path d="M655 398 L705 398 L698 438 L662 438Z" fill="#8a9299"/><rect x="672" y="360" width="18" height="44" rx="7" fill="#ffe9a8" transform="rotate(24 681 382)"/></g>
-<g><path d="M345 372 L382 372 L377 402 L350 402Z" fill="#c73e2c"/><rect x="355" y="342" width="14" height="34" rx="6" fill="#ffe9a8" transform="rotate(-20 362 359)"/></g>
-<g><path d="M578 372 L615 372 L610 402 L583 402Z" fill="#8a9299"/><rect x="590" y="342" width="14" height="34" rx="6" fill="#ffe9a8" transform="rotate(20 597 359)"/></g>
-</g>
-<g fill="#e6eee9" font-size="16" font-family="sans-serif">
-<text x="330" y="82">藍：折疊太陽能板</text><text x="610" y="70">紫：鐵件仿神社突出</text>
-<text x="390" y="175">紅：承重 2 噸鋼索</text><text x="95" y="300">基樁 6 m</text>
-<text x="720" y="390">玻璃罐斜插桶座</text><text x="405" y="425" fill="#ffdf8a">環河亮化</text></g>
+<path d="M345 145 L395 108 L425 145Z"/><path d="M425 145 L465 108 L505 145Z"/>
+<path d="M505 145 L545 108 L585 145Z"/><path d="M585 145 L615 115 L635 145Z"/></g>
+<g stroke="#9fd4e8" stroke-width="3" fill="none"><path d="M360 92 L600 92"/><path d="M585 82 L602 92 L585 102"/><path d="M375 82 L358 92 L375 102"/></g>
+<!-- bottles -->
+<g><path d="M255 398 L305 398 L298 438 L262 438Z" fill="#c73e2c"/><rect x="268" y="360" width="18" height="44" rx="7" fill="#ffe9a8" transform="rotate(-24 277 382)"/>
+<path d="M655 398 L705 398 L698 438 L662 438Z" fill="#8a9299"/><rect x="672" y="360" width="18" height="44" rx="7" fill="#ffe9a8" transform="rotate(24 681 382)"/></g>
+<g fill="#e6eee9" font-size="15" font-family="sans-serif">
+<text x="150" y="88">鐵件上方凸出</text><text x="150" y="185">下方連接兩支基樁</text>
+<text x="380" y="78">鋼索拖動太陽能板開啟／收合</text>
+<text x="400" y="172">兩條耐重 2 噸鋼索</text><text x="405" y="425" fill="#ffdf8a">環河亮化</text></g>
 </svg>
 <figcaption>示意圖：四支基樁、紅鋼索、藍折疊板、紫鐵件仿神社突出；玻璃罐斜插桶座，夜間環河亮化。尺寸待確認。</figcaption>
 </figure>
@@ -119,14 +112,14 @@ footer{margin-top:56px;background:var(--deep);color:#cfe0d8;padding:28px 0;font-
 <section id="torii"><div class="wrap">
 <div class="eyebrow">TORII</div><h2>基樁鳥居</h2>
 <div class="grid">
-<div class="card"><h3>六米基樁</h3><p>PHC 預力混凝土基樁／電線桿型，六米高，四支成組支撐。</p></div>
-<div class="card"><h3>鐵件仿神社</h3><p>基樁頂以鐵件向外突出，做出仿神社鳥居的翹起造型。</p></div>
-<div class="card"><h3>鋼索連結</h3><p>承重兩噸鋼索，連結另一面太陽能基樁鳥居，跨越步道承載上方太陽能板。</p></div>
+<div class="card"><h3>六米基樁</h3><p>PHC 預力混凝土基樁／電線桿型，六米高，兩支一組、相對一對相同造型。</p></div>
+<div class="card"><h3>鐵件仿神社</h3><p>鐵件在基樁上方凸出一點，再往下一點連接兩根基樁，仿神社造型；相對位置再一對相同造型基樁。</p></div>
+<div class="card"><h3>鋼索連結</h3><p>兩條耐重兩噸鋼索連接兩對基樁，可拖動太陽能板開啟收合。</p></div>
 </div></div></section>
 
 <section id="fold"><div class="wrap">
 <div class="eyebrow">FOLDING</div><h2>折疊收納</h2>
-<p>太陽能板放在鋼索與基樁鳥居上方，運用可折疊收納概念：展開時發電並為步道遮蔭，收納時讓天光進入，也降低強風受力。折疊方式、驅動與收納位置待確認。</p>
+<p>太陽能板由兩條鋼索拖動開啟收合：展開發電遮蔭，收合讓天光進入。驅動與收納位置待確認。</p>
 </div></section>
 
 <section id="light"><div class="wrap">
