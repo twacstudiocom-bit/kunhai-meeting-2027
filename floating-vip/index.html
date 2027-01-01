@@ -35,7 +35,32 @@ figcaption{padding:10px 4px 0;color:#26362f}figcaption b{color:var(--teal)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{color:var(--teal);line-height:1.4;margin-bottom:8px}
 .card h3 a{color:var(--teal)}
-.story{background:var(--deep);color:#eef5f0;border-radius:20px;padding:28px 24px;margin-bottom:16px}.story .quote{font-size:clamp(22px,4vw,30px);line-height:1.45;font-weight:800;color:#fff}.story p{margin-top:12px;color:#d8e8de;max-width:44em}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px;margin-top:16px}.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.step b{display:block;color:var(--teal);margin-bottom:6px}
+.serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+.story{position:relative;overflow:hidden;border-radius:20px;margin-bottom:16px;background:var(--deep);color:#fff;isolation:isolate}
+.story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.story::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,22,.18) 0%,rgba(10,26,22,.45) 42%,rgba(8,22,18,.92) 100%)}
+.story-in{padding:min(34vw,300px) 26px 28px}
+.story .kick{letter-spacing:.4em;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:12px}
+.story .quote{font-size:clamp(26px,5vw,40px);line-height:1.4;font-weight:800;color:#fff;max-width:16em;text-wrap:balance}
+.story p{margin-top:14px;color:#e6f0e9;max-width:42em}
+.story .cap{margin-top:16px;font-size:14px;color:#cfe0d4;letter-spacing:.08em}
+.parallel{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:16px 0}
+.pane{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.pane .when{font-size:13px;letter-spacing:.35em;font-weight:700;color:#8a6d2f}
+.pane svg{width:100%;max-width:300px;height:auto;margin:10px auto 6px;display:block}
+.pane b{display:block;color:var(--teal);font-size:19px;margin-bottom:4px}
+.pane p{color:var(--mut);font-size:15px}
+.eq{align-self:center;font-size:26px;font-weight:800;color:#8a6d2f}
+.act{position:relative;padding-top:26px}
+.act::before{content:"";position:absolute;top:0;left:20px;right:20px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),#c9a24d)}
+.act .no{font-size:30px;line-height:1;color:#c9a24d;font-weight:800;margin-bottom:10px}
+.pull{margin:20px 0 4px;text-align:center;font-size:clamp(21px,4vw,28px);font-weight:800;color:var(--deep);line-height:1.5}
+.pull span{color:#8a6d2f}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px;margin-top:16px}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px 16px 52px}
+.step i{position:absolute;left:14px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--deep);color:var(--gold);font-style:normal;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step b{display:block;color:var(--teal);margin-bottom:6px}
+@media(max-width:560px){.story-in{padding:190px 20px 24px}.parallel{grid-template-columns:1fr}.eq{justify-self:center;transform:rotate(90deg);line-height:1}.pane{padding:16px}}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;-webkit-overflow-scrolling:touch}
 table{width:100%;min-width:680px;border-collapse:collapse;background:#fff}
 th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--deep);color:#fff;line-height:1.4}
@@ -89,17 +114,32 @@ footer{padding:48px 20px;color:var(--mut);text-align:center}
 </div></section>
 
 <section id="design"><h2>去梯之言・孔明</h2><p class="sub">離岸即去梯——不是把人困住，是把干擾留在岸上。</p>
-<div class="story"><p class="quote">有些話，要等四下安靜了，才說得出口。</p><p>浮台慢慢離岸，岸邊的聲音一點一點退遠。沒有人會突然推門進來，沒有鄰桌聽得到，也不用壓低聲音。肩膀放下來了，話，也就真了。</p></div>
-<div class="grid">
-<div class="card"><h3>典故・上樓去梯</h3><p>「去梯之言」出自《三國志・蜀書・諸葛亮傳》：劉琦屢向諸葛亮（孔明）求自保之計，孔明避嫌不答。劉琦便邀他登高樓，命人撤去梯子——四下無人、旁人聽不到，孔明才肯說出真話。去梯之言，就是只有在完全私密時，才說得出口的話。</p></div>
-<div class="card"><h3>連結・湖心就是那座高樓</h3><p>當年撤的是梯子，今天撤的是岸。登台、備餐齊全、導索牽引離岸，到了湖中央，包廂就是一座浮在水上的高樓：看得到湖光夕陽，卻沒有人能隨意靠近。私密不是把門關緊，是距離自然把喧嘩隔開。</p></div>
-<div class="card"><h3>放鬆・把緊張留在岸上</h3><p>重要的話、家人的話、和解的話、慶祝的話，都怕被打斷。湖心用餐先給人一段安靜：水波、暖光、慢慢上菜，不催、不趕、不被旁人看見。先放鬆，才談得深；先安心，才笑得開——這正是包廂不在餐廳裡、要到湖中央的理由。</p></div>
+<div class="story"><img src="/assets/scene4-night.jpg" alt="湖中央浮台包廂夜景，暖光倒映湖面" width="1280" height="720" loading="lazy" decoding="async"><div class="story-in">
+<p class="kick">去 梯 之 言</p>
+<p class="quote serif">有些話，要等四下安靜了，才說得出口。</p>
+<p>浮台慢慢離岸，岸邊的聲音一點一點退遠。沒有人會突然推門進來，沒有鄰桌聽得到，也不用壓低聲音。肩膀放下來了，話，也就真了。</p>
+<p class="cap">湖心夜色・暖光・水波——安靜，是這間包廂的第一道菜。</p>
+</div></div>
+<div class="parallel" role="img" aria-label="對照圖：當年劉琦登高樓撤梯求孔明真話；今天客人登浮台離岸，湖心密談">
+<div class="pane"><p class="when">當 年</p>
+<svg viewBox="0 0 300 170" aria-hidden="true"><path d="M92 34 L150 10 L208 34" fill="none" stroke="#17463b" stroke-width="5" stroke-linecap="round"/><path d="M104 40 L196 40" stroke="#17463b" stroke-width="3"/><g stroke="#17463b" stroke-width="3"><path d="M112 40 L112 78 M188 40 L188 78"/><path d="M104 78 L196 78"/><path d="M122 78 L122 146 M178 78 L178 146"/><path d="M104 146 L196 146"/></g><circle cx="136" cy="56" r="7" fill="#17463b"/><path d="M136 63 L136 78" stroke="#17463b" stroke-width="5" stroke-linecap="round"/><circle cx="164" cy="56" r="7" fill="#8a6d2f"/><path d="M164 63 L164 78" stroke="#8a6d2f" stroke-width="5" stroke-linecap="round"/><g stroke="#9e2b1f" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"><path d="M206 70 L246 146"/><path d="M224 70 L264 146"/><path d="M216 92 L234 92"/><path d="M226 114 L244 114"/><path d="M236 134 L254 134"/></g><path d="M200 60 L272 154" stroke="#9e2b1f" stroke-width="3.5" stroke-linecap="round"/><text x="140" y="164" font-size="13" text-anchor="middle" fill="#46534c">高樓之上，梯子撤去</text></svg>
+<b>上樓・去梯</b><p>劉琦撤梯，四下無人，孔明才肯說真話。</p></div>
+<div class="eq" aria-hidden="true">＝</div>
+<div class="pane"><p class="when">今 天</p>
+<svg viewBox="0 0 300 170" aria-hidden="true"><path d="M8 130 Q60 120 112 130 T216 130 T300 126 L300 170 L0 170 L0 134 Z" fill="#cfe3e8"/><path d="M104 58 L212 58" stroke="#17463b" stroke-width="6" stroke-linecap="round"/><rect x="112" y="62" width="92" height="46" rx="5" fill="#f7e3b8" stroke="#17463b" stroke-width="2.5"/><path d="M135 62 L135 108 M158 62 L158 108 M181 62 L181 108" stroke="#17463b" stroke-width="2"/><circle cx="146" cy="84" r="6" fill="#17463b"/><circle cx="170" cy="84" r="6" fill="#8a6d2f"/><path d="M100 114 L216 114" stroke="#17463b" stroke-width="5" stroke-linecap="round"/><rect x="116" y="120" width="34" height="9" rx="4" fill="#17463b"/><rect x="166" y="120" width="34" height="9" rx="4" fill="#17463b"/><path d="M112 96 L34 90 M112 106 L34 108" stroke="#9e2b1f" stroke-width="2.5"/><circle cx="26" cy="99" r="9" fill="none" stroke="#9e2b1f" stroke-width="3"/><circle cx="26" cy="99" r="2.5" fill="#9e2b1f"/><path d="M122 144 q14 7 28 0 M168 152 q14 7 28 0" stroke="#7fb09c" stroke-width="2.5" fill="none"/><text x="158" y="166" font-size="13" text-anchor="middle" fill="#46534c">浮台離岸，喧嘩退遠</text></svg>
+<b>離岸・去梯</b><p>導索牽引到湖中央，距離把干擾隔開。</p></div>
 </div>
+<div class="grid">
+<div class="card act"><p class="no serif">壹</p><h3>典故・上樓去梯</h3><p>「去梯之言」出自《三國志・蜀書・諸葛亮傳》：劉琦屢向諸葛亮（孔明）求自保之計，孔明避嫌不答。劉琦便邀他登高樓，命人撤去梯子——四下無人、旁人聽不到，孔明才肯說出真話。去梯之言，就是只有在完全私密時，才說得出口的話。</p></div>
+<div class="card act"><p class="no serif">貳</p><h3>連結・湖心就是那座高樓</h3><p>當年撤的是梯子，今天撤的是岸。登台、備餐齊全、導索牽引離岸，到了湖中央，包廂就是一座浮在水上的高樓：看得到湖光夕陽，卻沒有人能隨意靠近。私密不是把門關緊，是距離自然把喧嘩隔開。</p></div>
+<div class="card act"><p class="no serif">參</p><h3>放鬆・把緊張留在岸上</h3><p>重要的話、家人的話、和解的話、慶祝的話，都怕被打斷。湖心用餐先給人一段安靜：水波、暖光、慢慢上菜，不催、不趕、不被旁人看見。先放鬆，才談得深；先安心，才笑得開——這正是包廂不在餐廳裡、要到湖中央的理由。</p></div>
+</div>
+<p class="pull serif">私密靠<span>距離</span>，不靠關門。</p>
 <div class="steps">
-<div class="step"><b>登台・入席</b>岸邊登台，食材飲品備好才出發，像登上高樓。</div>
-<div class="step"><b>離岸・去梯</b>導索牽引離岸，岸邊聲音退遠，私密自然形成。</div>
-<div class="step"><b>湖心・密談</b>在湖中央慢慢吃、慢慢說，真話不用壓低聲音。</div>
-<div class="step"><b>回岸・下樓</b>談完回岸，像下樓回到人間；緊急回岸、救生與通訊仍須保留。</div>
+<div class="step"><i>1</i><b>登台・入席</b>岸邊登台，食材飲品備好才出發，像登上高樓。</div>
+<div class="step"><i>2</i><b>離岸・去梯</b>導索牽引離岸，岸邊聲音退遠，私密自然形成。</div>
+<div class="step"><i>3</i><b>湖心・密談</b>在湖中央慢慢吃、慢慢說，真話不用壓低聲音。</div>
+<div class="step"><i>4</i><b>回岸・下樓</b>談完回岸，像下樓回到人間；緊急回岸、救生與通訊仍須保留。</div>
 </div>
 <p class="sub" style="margin-top:16px">解說牌與包廂命名可引用孔明典故，讓客人一登台就懂：這一餐，賣的不只是菜，是難得的安靜。命名與解說文字定稿待會議確認。</p>
 </section>
