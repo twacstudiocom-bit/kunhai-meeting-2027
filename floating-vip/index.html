@@ -13,25 +13,38 @@
 <link rel="canonical" href="https://floating-vip.pages.dev/"><link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#17352f"><meta name="apple-mobile-web-app-title" content="湖邊浮台VIP包廂">
 <style>
-:root{--ink:#14201c;--paper:#f5f3ec;--deep:#17352f;--teal:#1f4d44;--gold:#c9a24b;--mut:#5c665f;--line:#d8d2c2}
+:root{--ink:#12201b;--paper:#f5f3ec;--deep:#14302a;--teal:#17463b;--gold:#ffd98a;--mut:#46534c;--line:#cfc8b4;--card:#fff}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75}
-header{background:var(--deep);color:#fff;padding:56px 20px 40px}.wrap{max-width:980px;margin:auto;padding:0 20px}
-.kicker{letter-spacing:.35em;font-size:13px;color:#b9d6c9}h1{font-size:clamp(34px,7vw,58px);line-height:1.2;margin:12px 0}
-.lead{font-size:18px;max-width:760px;color:#e8f0ea}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.chip{border:1px solid #6fa08d;border-radius:999px;padding:6px 14px;font-size:15px}.chip b{color:#ffd98a}
-nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap}
-nav a{display:inline-block;padding:14px 18px;color:var(--teal);text-decoration:none;font-weight:700}
-section{padding:44px 0 8px}h2{font-size:30px;margin-bottom:8px}.sub{color:var(--mut);margin-bottom:20px}
-video{width:100%;border-radius:16px;background:#000}figure{margin:0 0 26px}figure img{width:100%;border-radius:16px;display:block}
-figcaption{padding:10px 4px;color:#33413a}figcaption b{color:var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{color:var(--teal);margin-bottom:6px}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
-th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--deep);color:#fff}
-.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;overflow-x:auto}
-footer{padding:40px 20px;color:var(--mut);text-align:center}
-@media(max-width:560px){th,td{padding:10px;font-size:15px}}
+body{font-family:"Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;-webkit-text-size-adjust:100%}
+::selection{background:#17463b;color:#fff}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,video:focus-visible{outline:3px solid #b7791f;outline-offset:3px}
+header{background:var(--deep);color:#fff;padding:56px 0 44px}.wrap{max-width:980px;margin:auto;padding:0 20px}
+.kicker{letter-spacing:.35em;font-size:13px;font-weight:700;color:#c4e2d3}h1{font-size:clamp(36px,7vw,58px);line-height:1.15;margin:12px 0 16px;letter-spacing:.01em}
+.lead{font-size:18px;max-width:46em;color:#eef5f0}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{border:1px solid #7fb09c;border-radius:999px;padding:7px 14px;font-size:15px;line-height:1.4}.chip b{color:var(--gold)}
+nav{padding-left:max(0px,calc((100% - 980px)/2 + 2px));position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;color:var(--teal);text-decoration:none;font-weight:700}
+nav a:hover{background:#e9efe8}
+section{padding:48px 0 8px;scroll-margin-top:60px}h2{font-size:30px;line-height:1.25;margin-bottom:8px}.sub{color:var(--mut);margin-bottom:20px;max-width:46em}
+video{width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#000;display:block}
+.scenes{display:grid;gap:8px}
+figure{margin:0 0 24px}figure img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block;background:#d9e2dc}
+figcaption{padding:10px 4px 0;color:#26362f}figcaption b{color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{color:var(--teal);line-height:1.4;margin-bottom:8px}
+.card h3 a{color:var(--teal)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:680px;border-collapse:collapse;background:#fff}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--deep);color:#fff;line-height:1.4}
+tr:last-child td{border-bottom:0}
+.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.plan svg{display:block;min-width:720px;width:100%;height:auto}
+footer{padding:48px 20px;color:var(--mut);text-align:center}
+@media(min-width:760px){.scenes{grid-template-columns:1fr 1fr;column-gap:20px}figure{margin-bottom:16px}}
+@media(max-width:560px){body{font-size:16px}header{padding:40px 0 32px}.wrap{padding:0 16px}.lead{font-size:17px}section{padding:36px 0 4px}h2{font-size:27px}th,td{padding:10px;font-size:15px}.card{padding:18px}.plan{padding:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="wrap"><div class="kicker">KUNHAI</div>
 <h1>湖邊浮台VIP包廂</h1>
@@ -41,14 +54,15 @@ footer{padding:40px 20px;color:var(--mut);text-align:center}
 <nav><a href="#video">影片</a><a href="#scenes">分鏡</a><a href="#plan">動線概念</a><a href="#design">去梯之言</a><a href="#cases">國際案例</a><a href="#spec">規格</a></nav>
 <main class="wrap">
 <section id="video"><h2>影片</h2><p class="sub">20 秒精選四幕。</p>
-<video controls playsinline preload="metadata" poster="/assets/poster.jpg" src="/assets/floating-vip.mp4"></video></section>
+<video controls playsinline preload="none" width="1280" height="720" poster="/assets/poster.jpg" src="/assets/floating-vip.mp4"></video></section>
 
 <section id="scenes"><h2>分鏡</h2><p class="sub">多角度四幕，每幕不一樣。</p>
-<figure><img src="/assets/scene1-shore.jpg" alt="浮台包廂停靠湖邊"><figcaption><b>靠岸</b>　四間浮台 VIP 包廂停靠湖邊，兩大兩小，客人由岸邊登台。</figcaption></figure>
-<figure><img src="/assets/scene2-guide-cable.jpg" alt="雙鋼索導引離岸"><figcaption><b>離岸・導索</b>　食材飲品備好後，岸上絞盤收放雙鋼索，導引浮台離開岸邊往湖中央；水面只有導索與導引樁，沒有湖下軌道。</figcaption></figure>
-<figure><img src="/assets/scene3-interior.jpg" alt="大間包廂內部12人"><figcaption><b>大間 12 人</b>　大圓桌、落地玻璃看湖；小間 8 人，同一套浮台與導索系統。</figcaption></figure>
-<figure><img src="/assets/scene4-night.jpg" alt="湖中央夜景"><figcaption><b>湖中央</b>　夜間浮台亮起暖光，湖面倒影，岸邊玻璃罐燈與步道相望。</figcaption></figure>
-</section>
+<div class="scenes">
+<figure><img src="/assets/scene1-shore.jpg" alt="浮台包廂停靠湖邊" width="1280" height="720" loading="lazy" decoding="async"><figcaption><b>靠岸</b>　四間浮台 VIP 包廂停靠湖邊，兩大兩小，客人由岸邊登台。</figcaption></figure>
+<figure><img src="/assets/scene2-guide-cable.jpg" alt="雙鋼索導引離岸" width="1280" height="720" loading="lazy" decoding="async"><figcaption><b>離岸・導索</b>　食材飲品備好後，岸上絞盤收放雙鋼索，導引浮台離開岸邊往湖中央；水面只有導索與導引樁，沒有湖下軌道。</figcaption></figure>
+<figure><img src="/assets/scene3-interior.jpg" alt="大間包廂內部12人" width="1280" height="720" loading="lazy" decoding="async"><figcaption><b>大間 12 人</b>　大圓桌、落地玻璃看湖；小間 8 人，同一套浮台與導索系統。</figcaption></figure>
+<figure><img src="/assets/scene4-night.jpg" alt="湖中央夜景" width="1280" height="720" loading="lazy" decoding="async"><figcaption><b>湖中央</b>　夜間浮台亮起暖光，湖面倒影，岸邊玻璃罐燈與步道相望。</figcaption></figure>
+</div></section>
 
 <section id="plan"><h2>動線概念</h2><p class="sub">概念示意，尺寸與位置待確認。</p>
 <div class="plan">
@@ -61,9 +75,9 @@ footer{padding:40px 20px;color:var(--mut);text-align:center}
 <rect x="730" y="100" width="130" height="44" fill="#dfe9e2" stroke="#1f4d44"/><text x="795" y="128">大間 12人 ×2</text>
 <rect x="730" y="152" width="130" height="44" fill="#e4e8f2" stroke="#1f4d44"/><text x="795" y="180">小間 8人 ×2</text>
 </g>
-<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
-<path d="M175 132 L395 132" stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#ar)"/><path d="M175 152 L395 152" stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
-<text x="285" y="122" font-size="15" text-anchor="middle" fill="#c0392b">雙鋼索導引（導索）</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9e2b1f"/></marker></defs>
+<path d="M175 132 L395 132" stroke="#9e2b1f" stroke-width="2.5" fill="none" marker-end="url(#ar)"/><path d="M175 152 L395 152" stroke="#9e2b1f" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="285" y="122" font-size="15" text-anchor="middle" fill="#9e2b1f">雙鋼索導引（導索）</text>
 <path d="M525 160 L725 160" stroke="#5c665f" stroke-width="2" stroke-dasharray="4 5" fill="none"/>
 <text x="460" y="282" font-size="15" text-anchor="middle" fill="#5c665f">絞盤、鋼索拉力、導引樁、浮力、供電供水與安全法規待專業確認</text>
 </svg></div>
@@ -90,18 +104,18 @@ footer{padding:40px 20px;color:var(--mut);text-align:center}
 <div class="card"><h3><a href="https://panorama-systems.com/catalog/deck-machinery/anchor-mooring/modular-pontoon-systems-mps-spudleg-system-for-pontoon-positioning" target="_blank" rel="noopener">Spudleg 定位樁系統</a></h3><p>鋼樁穿過浮台導環插入湖底定位，液壓／絞盤／自重三種升降。湖中央停靠點可用簡化版導引樁。</p></div>
 </div>
 <h3 style="margin:24px 0 10px;color:var(--teal)">做法比較</h3>
-<table><tr><th>做法</th><th>驅動／定位</th><th>成本與維護</th><th>結論</th></tr>
+<div class="tablewrap"><table><tr><th scope="col">做法</th><th scope="col">驅動／定位</th><th scope="col">成本與維護</th><th scope="col">結論</th></tr>
 <tr><td>湖下軌道（不採用）</td><td>軌道車帶浮台走</td><td>最高；湖底施工、淤泥、水草、鏽蝕維修都難</td><td>不推薦</td></tr>
 <tr><td>舷外機自走</td><td>馬達推進、人工駕駛</td><td>初裝便宜；要駕駛、油料、噪音、漂移風險</td><td>不推薦</td></tr>
 <tr><td><b>岸上絞盤＋雙鋼索導引</b></td><td>岸上電動絞盤收放鋼索，雙索定路線；湖中央 2–4 支導引樁＋導環定位，岸邊同樣導引樁停靠</td><td>最低；設備全在岸上好維修，浮台無馬達無油，路線固定不漂移，水位變化導環上下滑</td><td><b>推薦</b></td></tr>
 <tr><td>四角錨絞盤</td><td>四角鋼索連湖底錨塊收放定位</td><td>中；錨塊與鋼索範圍大，移動路線不如雙索直</td><td>備選</td></tr>
 <tr><td>固定浮台＋接駁船</td><td>浮台固定湖中央，客人搭船</td><td>最便宜；但失去包廂離岸儀式</td><td>省錢備案</td></tr>
-</table>
+</table></div>
 <div class="card" style="margin-top:16px"><h3>推薦定案方向</h3><p>HDPE／鋼浮筒浮台＋岸上電動絞盤＋雙鋼索導引＋湖中央與岸邊導引樁定位。工程落地採鋼索導引，一樣控制離岸到湖中央，成本與維護比湖下軌道差一個等級。浮力、樁深、鋼索拉力、風浪停航與載客法規待專業計算確認，不在此編造數字。</p></div>
 </section>
 
 <section id="spec"><h2>規格</h2><p class="sub">照原文，待確認分開標示。</p>
-<table><tr><th>項目</th><th>內容</th><th>狀態</th></tr>
+<div class="tablewrap"><table><tr><th scope="col">項目</th><th scope="col">內容</th><th scope="col">狀態</th></tr>
 <tr><td>餐廳包廂</td><td>餐廳內部不提供包廂</td><td>已定</td></tr>
 <tr><td>浮台包廂</td><td>湖邊浮台四間 VIP 包廂</td><td>已定</td></tr>
 <tr><td>大間</td><td>兩間，各容納 12 人</td><td>已定</td></tr>
@@ -112,7 +126,7 @@ footer{padding:40px 20px;color:var(--mut);text-align:center}
 <tr><td>導索工程</td><td>絞盤規格、鋼索拉力、導引樁深度與浮台浮力</td><td>待專業計算</td></tr>
 <tr><td>安全法規</td><td>載客安全、救生、消防、供電供水、污水處理</td><td>待確認</td></tr>
 <tr><td>天候</td><td>風浪、暴雨、颱風停航與緊急回岸</td><td>待確認</td></tr>
-</table></section>
+</table></div></section>
 </main>
 <footer>湖邊浮台VIP包廂</footer>
 </body></html>
