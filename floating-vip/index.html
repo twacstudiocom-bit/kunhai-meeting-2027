@@ -18,12 +18,12 @@
 body{font-family:"Noto Sans TC","PingFang TC",system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;-webkit-text-size-adjust:100%}
 ::selection{background:#17463b;color:#fff}
 a{color:var(--teal);text-underline-offset:3px}
-a:focus-visible,video:focus-visible{outline:3px solid #b7791f;outline-offset:3px}
+a:focus-visible,video:focus-visible,[tabindex]:focus-visible{outline:3px solid #b7791f;outline-offset:3px}
 header{background:var(--deep);color:#fff;padding:56px 0 44px}.wrap{max-width:980px;margin:auto;padding:0 20px}
 .kicker{letter-spacing:.35em;font-size:13px;font-weight:700;color:#c4e2d3}h1{font-size:clamp(36px,7vw,58px);line-height:1.15;margin:12px 0 16px;letter-spacing:.01em}
 .lead{font-size:18px;max-width:46em;color:#eef5f0}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .chip{border:1px solid #7fb09c;border-radius:999px;padding:7px 14px;font-size:15px;line-height:1.4}.chip b{color:var(--gold)}
-nav{padding-left:max(0px,calc((100% - 980px)/2 + 2px));position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav{padding-left:max(0px,calc((100% - 980px)/2 + 2px));position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav a{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;color:var(--teal);text-decoration:none;font-weight:700}
 nav a:hover{background:#e9efe8}
@@ -34,7 +34,7 @@ figure{margin:0 0 24px}figure img{width:100%;height:auto;aspect-ratio:16/9;objec
 figcaption{padding:10px 4px 0;color:#26362f}figcaption b{color:var(--teal)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{color:var(--teal);line-height:1.4;margin-bottom:8px}
-.card h3 a{color:var(--teal)}
+.card h3 a{color:var(--teal);display:flex;align-items:center;min-height:48px}
 .serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
 .story{position:relative;overflow:hidden;border-radius:20px;margin-bottom:16px;background:var(--deep);color:#fff;isolation:isolate}
 .story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
@@ -46,16 +46,16 @@ figcaption{padding:10px 4px 0;color:#26362f}figcaption b{color:var(--teal)}
 .story .cap{margin-top:16px;font-size:14px;color:#cfe0d4;letter-spacing:.08em}
 .parallel{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:16px 0}
 .pane{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
-.pane .when{font-size:13px;letter-spacing:.35em;font-weight:700;color:#8a6d2f}
+.pane .when{font-size:13px;letter-spacing:.35em;font-weight:700;color:#7d6127}
 .pane img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:10px auto 12px;display:block}
 .pane b{display:block;color:var(--teal);font-size:19px;margin-bottom:4px}
 .pane p{color:var(--mut);font-size:15px}
-.eq{align-self:center;font-size:26px;font-weight:800;color:#8a6d2f}
+.eq{align-self:center;font-size:26px;font-weight:800;color:#7d6127}
 .act{position:relative;padding-top:26px}
-.act::before{content:"";position:absolute;top:0;left:20px;right:20px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),#c9a24d)}
-.act .no{font-size:30px;line-height:1;color:#c9a24d;font-weight:800;margin-bottom:10px}
+.act::before{content:"";position:absolute;top:0;left:20px;right:20px;height:3px;border-radius:2px;background:linear-gradient(90deg,#d9b45c,#7d6127)}
+.act .no{font-size:30px;line-height:1;color:#7d6127;font-weight:800;margin-bottom:10px}
 .pull{margin:20px 0 4px;text-align:center;font-size:clamp(21px,4vw,28px);font-weight:800;color:var(--deep);line-height:1.5}
-.pull span{color:#8a6d2f}
+.pull span{color:#7d6127}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px;margin-top:16px}
 .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px 16px 52px}
 .step i{position:absolute;left:14px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--deep);color:var(--gold);font-style:normal;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
@@ -91,8 +91,8 @@ footer{padding:48px 20px;color:var(--mut);text-align:center}
 </div></section>
 
 <section id="plan"><h2>動線概念</h2><p class="sub">概念示意，尺寸與位置待確認。</p>
-<div class="plan">
-<svg viewBox="0 0 920 320" width="100%" role="img" aria-label="浮台包廂雙鋼索導引動線示意">
+<div class="plan" tabindex="0" role="region" aria-label="動線概念圖，可橫向捲動">
+<svg viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="浮台包廂雙鋼索導引動線示意">
 <rect x="10" y="40" width="900" height="200" rx="90" fill="#cfe3e8" stroke="#1f4d44"/>
 <text x="460" y="72" font-size="18" text-anchor="middle" fill="#1f4d44">湖（魚身滯洪池／人工濕地）</text>
 <g font-size="15" text-anchor="middle">
@@ -120,13 +120,13 @@ footer{padding:48px 20px;color:var(--mut);text-align:center}
 <p>浮台慢慢離岸，岸邊的聲音一點一點退遠。沒有人會突然推門進來，沒有鄰桌聽得到，也不用壓低聲音。肩膀放下來了，話，也就真了。</p>
 <p class="cap">湖心夜色・暖光・水波——安靜，是這間包廂的第一道菜。</p>
 </div></div>
-<div class="parallel" role="img" aria-label="對照圖：當年劉琦登高樓撤梯求孔明真話；今天客人登浮台離岸，湖心密談">
+<div class="parallel">
 <div class="pane"><p class="when">當 年</p>
-<img src="/assets/parallel-ancient.jpg" alt="當年劉琦與孔明在高樓密談，木梯撤在樓下" width="1280" height="720" loading="eager" decoding="async">
+<img src="/assets/parallel-ancient.jpg" alt="當年劉琦與孔明在高樓密談，木梯撤在樓下" width="1280" height="720" loading="lazy" decoding="async">
 <b>上樓・去梯</b><p>劉琦撤梯，四下無人，孔明才肯說真話。</p></div>
 <div class="eq" aria-hidden="true">＝</div>
 <div class="pane"><p class="when">今 天</p>
-<img src="/assets/parallel-today.jpg" alt="今天浮台包廂雙鋼索導引離岸，岸邊絞盤牽引" width="1280" height="720" loading="eager" decoding="async">
+<img src="/assets/parallel-today.jpg" alt="今天浮台包廂雙鋼索導引離岸，岸邊絞盤牽引" width="1280" height="720" loading="lazy" decoding="async">
 <b>離岸・去梯</b><p>導索牽引到湖中央，距離把干擾隔開。</p></div>
 </div>
 <div class="grid">
@@ -154,7 +154,7 @@ footer{padding:48px 20px;color:var(--mut);text-align:center}
 <div class="card"><h3><a href="https://panorama-systems.com/catalog/deck-machinery/anchor-mooring/modular-pontoon-systems-mps-spudleg-system-for-pontoon-positioning" target="_blank" rel="noopener">Spudleg 定位樁系統</a></h3><p>鋼樁穿過浮台導環插入湖底定位，液壓／絞盤／自重三種升降。湖中央停靠點可用簡化版導引樁。</p></div>
 </div>
 <h3 style="margin:24px 0 10px;color:var(--teal)">做法比較</h3>
-<div class="tablewrap"><table><tr><th scope="col">做法</th><th scope="col">驅動／定位</th><th scope="col">成本與維護</th><th scope="col">結論</th></tr>
+<div class="tablewrap" tabindex="0" role="region" aria-label="做法比較表，可橫向捲動"><table><tr><th scope="col">做法</th><th scope="col">驅動／定位</th><th scope="col">成本與維護</th><th scope="col">結論</th></tr>
 <tr><td>湖下軌道（不採用）</td><td>軌道車帶浮台走</td><td>最高；湖底施工、淤泥、水草、鏽蝕維修都難</td><td>不推薦</td></tr>
 <tr><td>舷外機自走</td><td>馬達推進、人工駕駛</td><td>初裝便宜；要駕駛、油料、噪音、漂移風險</td><td>不推薦</td></tr>
 <tr><td><b>岸上絞盤＋雙鋼索導引</b></td><td>岸上電動絞盤收放鋼索，雙索定路線；湖中央 2–4 支導引樁＋導環定位，岸邊同樣導引樁停靠</td><td>最低；設備全在岸上好維修，浮台無馬達無油，路線固定不漂移，水位變化導環上下滑</td><td><b>推薦</b></td></tr>
@@ -165,7 +165,7 @@ footer{padding:48px 20px;color:var(--mut);text-align:center}
 </section>
 
 <section id="spec"><h2>規格</h2><p class="sub">照原文，待確認分開標示。</p>
-<div class="tablewrap"><table><tr><th scope="col">項目</th><th scope="col">內容</th><th scope="col">狀態</th></tr>
+<div class="tablewrap" tabindex="0" role="region" aria-label="規格表，可橫向捲動"><table><tr><th scope="col">項目</th><th scope="col">內容</th><th scope="col">狀態</th></tr>
 <tr><td>餐廳包廂</td><td>餐廳內部不提供包廂</td><td>已定</td></tr>
 <tr><td>浮台包廂</td><td>湖邊浮台四間 VIP 包廂</td><td>已定</td></tr>
 <tr><td>大間</td><td>兩間，各容納 12 人</td><td>已定</td></tr>
