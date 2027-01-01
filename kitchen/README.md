@@ -1,0 +1,9 @@
+# 廚房・LGS模組化
+
+- 正式網址：https://kitchen-lgs.pages.dev
+- 檔案：dist/index.html、dist/manifest.json、dist/assets/（四幕分鏡圖、kitchen.mp4 20秒照片換幕影片、poster）
+- 內容：廚房至少100坪、上下兩層；下層料理備料出餐，上層儲藏空間與休息室、可看到樓下狀況；未來不排除高級鐵板燒、先預留；隔間待定先初步規劃（平面示意與動線）；工法 LGS 模組化建築。
+- 規格照原文，待確認分開標示，不編造。分享標題只留主題。
+- 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name kitchen-lgs --branch main --commit-dirty=true 更新同一網址（不加 branch 會變 Preview）；同步 kunhai-meeting-2027/kitchen/（影片與圖片二進位未進 GitHub，README 有網站連結）。
+
+- 2027-01-02 V1：四幕分鏡（下層／上層／鐵板燒預留／LGS模組化外觀）、20秒影片、隔間初規平面圖，部署 kitchen-lgs，存入 kunhai-meeting-2027/kitchen/
