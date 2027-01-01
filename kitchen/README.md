@@ -7,3 +7,4 @@
 - 接手：改 dist/index.html 後以 wrangler pages deploy dist --project-name kitchen-lgs --branch main --commit-dirty=true 更新同一網址（不加 branch 會變 Preview）；同步 kunhai-meeting-2027/kitchen/（影片與圖片二進位未進 GitHub，README 有網站連結）。
 
 - 2027-01-02 V1：四幕分鏡（下層／上層／鐵板燒預留／LGS模組化外觀）、20秒影片、隔間初規平面圖，部署 kitchen-lgs，存入 kunhai-meeting-2027/kitchen/
+- 2027-01-02 V2：廚房位置改餐廳內東端服務量體（非獨立建築）；新增位置幕、LGS幕改大棚內組裝、poster同步，影片20秒精選五幕，平面圖加餐廳大棚位置條，規格加位置列。
