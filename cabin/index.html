@@ -18,39 +18,49 @@
 <meta name="theme-color" content="#17352f">
 <meta name="apple-mobile-web-app-title" content="小木屋・螺旋基樁・LGS">
 <style>
-:root{--ink:#14201c;--paper:#f5f3ec;--deep:#17352f;--teal:#1f4d44;--gold:#c9a24b;--mut:#5c665f;--line:#d8d2c2}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75}
-header{background:var(--deep);color:#fff;padding:56px 20px 40px}
+:root{--ink:#14201c;--paper:#f5f3ec;--deep:#17352f;--teal:#1f4d44;--mut:#4a554d;--line:#cfc8b4;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;overflow-wrap:break-word;text-wrap:pretty}
+header{background:var(--deep);color:#fff;padding:56px 0 40px}
 .wrap{max-width:980px;margin:auto;padding:0 20px}
 .kicker{letter-spacing:.35em;font-size:13px;color:#b9d6c9}
-h1{font-size:clamp(34px,7vw,58px);line-height:1.2;margin:12px 0}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.2;margin:12px 0;text-wrap:balance}
 h1 span{color:#a8d8b9}
 .lead{font-size:18px;max-width:760px;color:#e8f0ea}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.chip{border:1px solid #6fa08d;border-radius:999px;padding:6px 14px;font-size:15px}
-.chip b{color:#ffd98a}
-nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap}
-nav a{display:inline-block;padding:14px 18px;color:var(--teal);text-decoration:none;font-weight:700}
-section{padding:44px 0 8px}
-h2{font-size:30px;margin-bottom:8px}
+.chip{display:inline-flex;align-items:center;min-height:40px;border:1px solid #7fae9b;border-radius:999px;padding:6px 14px;font-size:15px;line-height:1.5}
+.chip b{color:#ffd98a;margin-left:.35em}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:9;overflow-x:auto;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;color:var(--teal);text-decoration:none;font-weight:700;line-height:1.4}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
+section{padding:44px 0 8px;scroll-margin-top:72px}
+section:last-of-type{padding-bottom:36px}
+h2{font-size:30px;line-height:1.35;margin-bottom:8px;text-wrap:balance}
 .sub{color:var(--mut);margin-bottom:20px}
-video{width:100%;border-radius:16px;background:#000}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;background:#000}
 figure{margin:0 0 26px}
-figure img{width:100%;border-radius:16px;display:block}
-figcaption{padding:10px 4px;color:#33413a}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:left center;border-radius:16px;background:#e6e1d3}
+figcaption{padding:10px 4px;color:#33413a;line-height:1.7}
 figcaption b{color:var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.plan-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
+.plan-scroll svg{display:block;min-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin-bottom:8px;color:var(--teal)}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
-th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.card h3{margin-bottom:8px;color:var(--teal);line-height:1.45}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.65}
+tbody tr:last-child td{border-bottom:0}
 th{background:var(--deep);color:#fff}
-a.case{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;color:var(--ink);text-decoration:none}
+a.case{display:block;min-height:48px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;color:var(--ink);text-decoration:none;line-height:1.65}
+a.case:hover{border-color:var(--teal)}
 a.case b{color:var(--teal)}
 a.case span{color:var(--mut);font-size:15px}
 footer{padding:36px 20px 48px;color:var(--mut);text-align:center}
-@media(max-width:640px){header{padding:40px 0 32px}section{padding:34px 0 4px}}
+@media(max-width:640px){th,td{padding:10px 9px;font-size:15px;line-height:1.6}td:first-child{width:19%}th:nth-child(2),td:nth-child(2){width:47%}header{padding:40px 0 32px}section{padding:34px 0 4px;scroll-margin-top:64px}html{scroll-padding-top:64px}h2{font-size:26px}.lead{font-size:17px}.chip{font-size:14px;padding:6px 12px}nav a{padding:10px 14px}figure{margin-bottom:22px}.card{padding:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="wrap">
 <div class="kicker">KUNHAI</div>
@@ -63,25 +73,25 @@ footer{padding:36px 20px 48px;color:var(--mut);text-align:center}
 <span class="chip">工法 <b>LGS</b></span>
 </div>
 </div></header>
-<nav><a href="#film">影片</a><a href="#scenes">分鏡</a><a href="#entry">玄關</a><a href="#platform">平台</a><a href="#foundation">地基</a><a href="#spec">規格</a><a href="#cases">真實案例</a></nav>
+<nav aria-label="頁面導覽"><a href="#film">影片</a><a href="#scenes">分鏡</a><a href="#entry">玄關</a><a href="#platform">平台</a><a href="#foundation">地基</a><a href="#spec">規格</a><a href="#cases">真實案例</a></nav>
 <main class="wrap">
 <section id="film"><h2>影片</h2><p class="sub">20 秒精選五幕。</p>
-<video controls playsinline preload="metadata" poster="/assets/cabin-poster.jpg" src="/assets/cabin.mp4"></video>
+<video controls playsinline preload="none" width="1280" height="720" poster="/assets/cabin-poster.jpg" src="/assets/cabin.mp4"></video>
 </section>
 <section id="scenes"><h2>分鏡</h2><p class="sub">多角度十二幕，日式主題。</p>
-<figure><img src="/assets/scene1-front.jpg" alt="A字斜屋頂小木屋正面"><figcaption><b>正面</b>　A 字斜屋頂、三角形菱格玻璃、升高花玻璃平台。</figcaption></figure>
-<figure><img src="/assets/scene2-foyer.jpg" alt="小木屋入口外觀，設備不外露"><figcaption><b>入口</b>　設備不放外面，入門後才是玄關。</figcaption></figure>
-<figure><img src="/assets/scene3-platform.jpg" alt="屋頂太陽能板與二樓平台"><figcaption><b>平台</b>　屋頂太陽能板、二樓平台升高花玻璃遮蔽，看不到曬衣。</figcaption></figure>
-<figure><img src="/assets/scene4-screwpile.jpg" alt="螺旋基樁架高地基"><figcaption><b>地基</b>　螺旋基樁架高、LGS 底板、通風防潮層。</figcaption></figure>
-<figure><img src="/assets/scene5-dusk.jpg" alt="池邊小木屋黃昏"><figcaption><b>池邊</b>　一排小木屋臨水，平台花玻璃透光保隱私。</figcaption></figure>
-<figure><img src="/assets/scene6-lgs-eps.jpg" alt="LGS牆面內部EPS隔熱裝牆板"><figcaption><b>牆面</b>　LGS 輕鋼骨架內部灌 EPS 隔熱，再裝牆板。</figcaption></figure>
-<figure><img src="/assets/scene7-heater.jpg" alt="入門後玄關，右側儲藏室關閉"><figcaption><b>玄關・儲藏室</b>　入門後玄關右側儲藏室，熱水器藏在裡面一起規劃，外面看不到。</figcaption></figure>
-<figure><img src="/assets/scene8-japanese.jpg" alt="日式主題室內"><figcaption><b>日式室內</b>　榻榻米、障子、床之間、矮桌茶具、布團寢具。</figcaption></figure>
-<figure><img src="/assets/scene10-balcony-privacy.jpg" alt="陽台曬衣隱私外觀"><figcaption><b>曬衣隱私・外</b>　升高花玻璃遮蔽，池邊步道看不到衣服。</figcaption></figure>
-<figure><img src="/assets/scene11-drying.jpg" alt="二樓室內木衣櫃"><figcaption><b>衣櫃・內</b>　裡面衣櫃收納就好，不用花玻璃；外面才用升高花玻璃，看不到衣服。</figcaption></figure>
-<figure><img src="/assets/scene12-1f.jpg" alt="一樓格局"><figcaption><b>一樓</b>　玄關、榻榻米起居、衛浴、樓梯。</figcaption></figure>
-<figure><img src="/assets/scene13-2f.jpg" alt="二樓中央走道直通落地滑門到陽台"><figcaption><b>二樓・陽台動線</b>　布團寢區在左、衣櫃在右，中央走道直通落地滑門，推開就走到陽台；曬衣區在陽台側邊升高花玻璃後，看不到衣服。</figcaption></figure>
-<figure><svg viewBox="0 0 800 360" style="width:100%;height:auto;background:#f7f3ea;border-radius:12px" role="img" aria-label="一二樓平面">
+<figure><img src="/assets/scene1-front.jpg" width="1600" height="849" loading="lazy" decoding="async" alt="A字斜屋頂小木屋正面"><figcaption><b>正面</b>　A 字斜屋頂、三角形菱格玻璃、升高花玻璃平台。</figcaption></figure>
+<figure><img src="/assets/scene2-foyer.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="小木屋入口外觀，設備不外露"><figcaption><b>入口</b>　設備不放外面，入門後才是玄關。</figcaption></figure>
+<figure><img src="/assets/scene3-platform.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="屋頂太陽能板與二樓平台"><figcaption><b>平台</b>　屋頂太陽能板、二樓平台升高花玻璃遮蔽，看不到曬衣。</figcaption></figure>
+<figure><img src="/assets/scene4-screwpile.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="螺旋基樁架高地基"><figcaption><b>地基</b>　螺旋基樁架高、LGS 底板、通風防潮層。</figcaption></figure>
+<figure><img src="/assets/scene5-dusk.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="池邊小木屋黃昏"><figcaption><b>池邊</b>　一排小木屋臨水，平台花玻璃透光保隱私。</figcaption></figure>
+<figure><img src="/assets/scene6-lgs-eps.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="LGS牆面內部EPS隔熱裝牆板"><figcaption><b>牆面</b>　LGS 輕鋼骨架內部灌 EPS 隔熱，再裝牆板。</figcaption></figure>
+<figure><img src="/assets/scene7-heater.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="入門後玄關，右側儲藏室關閉"><figcaption><b>玄關・儲藏室</b>　入門後玄關右側儲藏室，熱水器藏在裡面一起規劃，外面看不到。</figcaption></figure>
+<figure><img src="/assets/scene8-japanese.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="日式主題室內"><figcaption><b>日式室內</b>　榻榻米、障子、床之間、矮桌茶具、布團寢具。</figcaption></figure>
+<figure><img src="/assets/scene10-balcony-privacy.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="陽台曬衣隱私外觀"><figcaption><b>曬衣隱私・外</b>　升高花玻璃遮蔽，池邊步道看不到衣服。</figcaption></figure>
+<figure><img src="/assets/scene11-drying.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="二樓室內木衣櫃"><figcaption><b>衣櫃・內</b>　裡面衣櫃收納就好，不用花玻璃；外面才用升高花玻璃，看不到衣服。</figcaption></figure>
+<figure><img src="/assets/scene12-1f.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="一樓格局"><figcaption><b>一樓</b>　玄關、榻榻米起居、衛浴、樓梯。</figcaption></figure>
+<figure><img src="/assets/scene13-2f.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="二樓中央走道直通落地滑門到陽台"><figcaption><b>二樓・陽台動線</b>　布團寢區在左、衣櫃在右，中央走道直通落地滑門，推開就走到陽台；曬衣區在陽台側邊升高花玻璃後，看不到衣服。</figcaption></figure>
+<figure><div class="plan-scroll"><svg viewBox="0 0 800 360" style="width:100%;height:auto;background:#f7f3ea;border-radius:12px" role="img" aria-label="一二樓平面">
 <text x="30" y="35" font-size="24" font-weight="700">一樓</text>
 <rect x="30" y="55" width="340" height="260" fill="none" stroke="#333" stroke-width="3"/>
 <rect x="30" y="55" width="110" height="90" fill="#dbeafe"/><text x="45" y="105" font-size="18">玄關</text>
@@ -95,7 +105,7 @@ footer{padding:36px 20px 48px;color:var(--mut);text-align:center}
 <rect x="430" y="55" width="340" height="70" fill="#fce7f3"/>
 <text x="440" y="85" font-size="15">曬衣區（花玻璃後）</text>
 <text x="715" y="85" font-size="16">陽台</text>
-<text x="440" y="110" font-size="13" fill="#5c665f">升高花玻璃，看不到衣服</text>
+<text x="440" y="110" font-size="13" fill="#4a554d">升高花玻璃，看不到衣服</text>
 <!-- balcony wall with door opening x560-650 -->
 <line x1="430" y1="125" x2="560" y2="125" stroke="#333" stroke-width="4"/>
 <line x1="650" y1="125" x2="770" y2="125" stroke="#333" stroke-width="4"/>
@@ -104,11 +114,11 @@ footer{padding:36px 20px 48px;color:var(--mut);text-align:center}
 <rect x="430" y="125" width="130" height="190" fill="#fef3c7"/><text x="455" y="225" font-size="19">布團寢區</text>
 <rect x="560" y="125" width="90" height="190" fill="#dcfce7"/><text x="568" y="300" font-size="15">中央走道</text><text x="562" y="148" font-size="14" fill="#1f4d44" font-weight="700">落地滑門</text>
 <rect x="700" y="125" width="70" height="110" fill="#e7d8c9"/><text x="712" y="185" font-size="17">衣櫃</text>
-<rect x="650" y="235" width="120" height="80" fill="#f3f4f6"/><text x="680" y="272" font-size="17">樓梯↓</text><text x="662" y="295" font-size="14" fill="#5c665f">上來先到走道</text>
+<rect x="650" y="235" width="120" height="80" fill="#f3f4f6"/><text x="680" y="272" font-size="17">樓梯↓</text><text x="662" y="295" font-size="14" fill="#4a554d">上來先到走道</text>
 <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#c0392b"/></marker></defs>
 <path d="M690 260 L605 260 L605 95" fill="none" stroke="#c0392b" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#arr)"/>
 <text x="612" y="205" font-size="15" fill="#c0392b" font-weight="700">動線</text>
-</svg><figcaption><b>平面・動線</b>　一樓入門後玄關右側儲藏室（熱水器藏入）、榻榻米起居；二樓樓梯上來→中央走道→落地滑門→陽台，布團在左、衣櫃在右不擋路。示意，尺寸待確認。</figcaption></figure>
+</svg></div><figcaption><b>平面・動線</b>　一樓入門後玄關右側儲藏室（熱水器藏入）、榻榻米起居；二樓樓梯上來→中央走道→落地滑門→陽台，布團在左、衣櫃在右不擋路。示意，尺寸待確認。</figcaption></figure>
 </section>
 <section id="entry"><h2>玄關</h2><p class="sub">入門先到玄關，再進室內。</p>
 <div class="grid">
@@ -129,13 +139,13 @@ footer{padding:36px 20px 48px;color:var(--mut);text-align:center}
 <div class="card"><h3>LGS 工法</h3><p>架高後直接安裝底板；牆面 LGS 骨架內部灌 EPS 隔熱，再裝牆板，耐震防潮。</p></div>
 </div></section>
 <section id="spec"><h2>規格</h2><p class="sub">給定與待確認分開。</p>
-<table>
-<tr><th>項目</th><th>給定</th><th>待確認</th></tr>
+<div class="table-wrap"><table>
+<tr><th scope="col">項目</th><th scope="col">給定</th><th scope="col">待確認</th></tr>
 <tr><td>位置形狀</td><td>池邊步道旁、A 字斜屋頂、三角形菱格玻璃</td><td>尺寸、棟數、間距</td></tr>
 <tr><td>玄關</td><td>太陽能供電、熱水器、儲藏室、入口右側隱蔽</td><td>熱水器型式容量、儲藏室大小</td></tr>
 <tr><td>屋頂平台</td><td>屋頂太陽能板、二樓中央走道直通落地滑門到小平台曬衣、升高花玻璃隱私</td><td>板片容量、平台尺寸、欄杆高度</td></tr>
 <tr><td>地基工法</td><td>螺旋基樁架高、防潮、底板直接安裝、LGS 耐震防潮</td><td>地質、樁深樁徑、架高高度、結構計算</td></tr>
-</table></section>
+</table></div></section>
 <section id="cases"><h2>真實案例</h2><p class="sub">點標題查看。</p>
 <a class="case" href="https://www.partel.ie/blog/drumhierny-woodland-holiday-lodges/" target="_blank" rel="noopener"><b>Drumhierny Woodland Lodges：LGS＋螺旋基樁</b><br><span>愛爾蘭 16 棟度假屋，LGS 框架配螺旋基樁取代傳統基礎、免混凝土。</span></a>
 <a class="case" href="https://www.darda.de/en/knowledge/screw-pile-foundation" target="_blank" rel="noopener"><b>螺旋基樁基礎說明</b><br><span>鋼製螺旋樁旋入土中傳力，免開挖、免養護，可承壓、抗拉、抗側力。</span></a>

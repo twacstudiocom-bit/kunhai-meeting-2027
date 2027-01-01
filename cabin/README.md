@@ -19,3 +19,4 @@
 - 2027-01-02 V11：刪舊站重作，新網址 cabin-japanese-lgs，正式網址回讀衣櫃/外面才用/十三幕、格柵廚房0，md5一致。
 - 2027-01-02 V12：刪日式庭院欄位（分鏡十二幕、影片重剪72秒）；二樓動線改合理：樓梯上來→中央走道→落地滑門→陽台，布團在左、衣櫃在右不擋路，曬衣區在陽台側邊升高花玻璃後；新二樓圖與平面動線箭頭。
 - 2027-01-02 V13：影片剪為 20 秒精選五幕（正面／日式室內／一樓／二樓陽台動線／池邊夜景），每幕 4 秒推鏡；分鏡仍十二幕。
+- 2027-01-02 V14：品質優化（內容不變，visible text 逐字比對一致）——對比 AA（--mut 加深 #4a554d、chip 邊框加亮）、nav/案例連結觸控 ≥48px＋focus-visible、12 圖 loading=lazy＋decoding=async＋實際寬高、影片 preload=none＋1280×720、section scroll-margin/scroll-padding（sticky nav 不遮標題）、規格表手機三欄排滿、平面 SVG 手機橫捲容器、分鏡圖 16/9 object-fit cover 裁首圖右側黑邊、reduced-motion、manifest 圖示尺寸修正 1600×686。
